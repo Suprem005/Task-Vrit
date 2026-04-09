@@ -1,7 +1,19 @@
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import {
+  ChevronLeftCircle,
+  ChevronRight,
+  ChevronRightCircle,
+} from "lucide-react";
 import Image from "next/image";
 import React from "react";
 
-const Card = ({
+const ClarityCard = ({
   bgColor,
   frontTitle,
   frontSub,
@@ -22,7 +34,7 @@ const Card = ({
 }) => {
   return (
     <div
-      className={`group @container ${bgColor} relative w-[592px] h-[341px] rounded-4xl  cursor-pointer mb-8`}
+      className={`group @container ${bgColor} relative w-[592px] h-[341px] rounded-4xl  cursor-pointer mb-4`}
     >
       {/* --- FRONT SLIDE --- */}
       <div
@@ -60,7 +72,7 @@ const Card = ({
       </div>
 
       {/* --- SECOND SLIDE (Back) --- */}
-      <div className="absolute inset-0 w-full h-full rounded-4xl flex items-start justify-between px-8 transition-all duration-700 ease-in-out transform translate-x-full opacity-0 group-hover:translate-x-0 group-hover:opacity-100 bg-black/10 backdrop-blur-sm">
+      <div className="absolute inset-0 w-full h-full rounded-4xl flex items-start justify-between px-8 transition-all duration-700 ease-in-out transform translate-x-full opacity-0 group-hover:translate-x-0 group-hover:opacity-100  backdrop-blur-sm">
         {/* Left Side: Main Image Wrapper */}
         <div className="relative h-full flex items-end">
           <div className="absolute top-[24px] left-[25px] z-20 -rotate-70">
@@ -68,8 +80,8 @@ const Card = ({
               src="/images/wow.png"
               alt="wow sticker"
               height={100}
-              width={120}
-              className="object-contain"
+              width={100}
+              className="object-contain w-auto h-auto"
             />
           </div>
 
@@ -88,8 +100,8 @@ const Card = ({
             src="/images/wow.png"
             alt="wow sticker"
             height={100}
-            width={120}
-            className="object-contain"
+            width={100}
+            className="w-auto h-auto object-contain"
           />
         </div>
         {/*Text Content */}
@@ -98,9 +110,21 @@ const Card = ({
             {backText}
           </p>
         </div>
+        <ChevronLeftCircle
+          size={24}
+          strokeWidth={1}
+          color="white"
+          className="absolute top-1/2 left-4 cursor-pointer"
+        />
+        <ChevronRightCircle
+          size={24}
+          strokeWidth={1}
+          color="white"
+          className="absolute top-1/2 right-4 cursor-pointer "
+        />
       </div>
     </div>
   );
 };
 
-export default Card;
+export default ClarityCard;

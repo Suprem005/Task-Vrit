@@ -1,3 +1,4 @@
+
 import Task1 from "./(ui-task)/task-1/page";
 
 const Home = () => {
