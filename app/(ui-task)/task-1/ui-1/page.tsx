@@ -8,6 +8,9 @@ import ThinkingBoy from "@/app/component/svg/ThinkingBoy";
 import React from "react";
 import CarouselCard from "@/app/component/card/CarouselCard";
 import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import RightArrow from "@/app/component/svg/RightArrow";
 
 export interface BackSlide {
   title: string;
@@ -33,42 +36,35 @@ const LearnByDoingData: BackSlide[] | null = [
 const Task1 = () => {
   return (
     <div className="flex flex-col flex-wrap items-center justify-center gap-10">
-      {/* <div
-        className="bg-[rgba(244,91,91,1)]
- relative w-[592px] h-[341px] rounded-4xl flex items-center justify-center mb-8"
-      >
-        <div className="absolute top-[41px] left-[250px] flex flex-col gap-4 pr-8">
-          <p className=" text-white font-bold text-[30px]  text-right tracking-wide pt-5">
-            Start With Clarity!
+      <div className="flex items-center justify-between w-full">
+        <div className="w-full flex items-center">
+          <p className="text-left pl-29 font-bold text-4xl">
+            <span className="text-emerald-600 font-bold text-4xl">Step</span>{" "}
+            In.{" "}
+            <span className="text-emerald-600 font-bold text-4xl">Skill</span>{" "}
+            Up.{" "}
+            <span className="text-emerald-600 font-bold text-4xl">Stand</span>{" "}
+            Out.
           </p>
-          <p className=" text-white font-normal text-[19.9px]  text-right tracking-wide pb-4">
-            Step into a better learning path.
-          </p>
-          <p className=" text-white font-normal text-[14.5px] text-right tracking-wide font-stretch-extra-expanded">
-            Overwhelmed by too many learning options? SkillShikshya provides a
-            clear, curated roadmap from the start. Whether you&apos;re a
-            beginner or upskilling, we have a path tailored to your growth.
-          </p>
+          <Image
+            src="/images/rocket.jpg"
+            alt="rocket"
+            height={70}
+            width={70}
+            className="h-full w-auto object-cover rounded-2xl"
+          />
         </div>
-
-        <div className=" absolute right-88 top-5 ">
-          <ThinkingBoy />
+        <div className="pr-29 cursor-pointer">
+          <Link href={"/task-1/ui-2"}>
+            <Button
+              variant={"default"}
+              className="flex items-center justify-center hover:cursor-pointer"
+            >
+              Visit UI-2
+              <RightArrow />
+            </Button>
+          </Link>
         </div>
-      </div> */}
-      <div className="w-full flex items-center justify-start">
-        <p className="text-left pl-29 font-bold text-4xl">
-          <span className="text-emerald-600 font-bold text-4xl">Step</span> In.{" "}
-          <span className="text-emerald-600 font-bold text-4xl">Skill</span> Up.{" "}
-          <span className="text-emerald-600 font-bold text-4xl">Stand</span>{" "}
-          Out.
-        </p>
-        <Image
-          src="/images/rocket.jpg"
-          alt="rocket"
-          height={70}
-          width={70}
-          className="h-full w-auto object-cover rounded-2xl"
-        />
       </div>
       <div className="flex flex-wrap items-center justify-center gap-8">
         <ClarityCard

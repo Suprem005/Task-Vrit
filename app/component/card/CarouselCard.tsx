@@ -1,4 +1,4 @@
-import { BackSlide } from "@/app/(ui-task)/task-1/page";
+import { BackSlide } from "@/app/(ui-task)/task-1/ui-1/page";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Carousel,
