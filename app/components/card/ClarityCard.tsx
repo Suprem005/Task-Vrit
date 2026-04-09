@@ -97,7 +97,6 @@ const Card = ({
           <p className="text-white text-right font-bold text-[20px] leading-tight tracking-wide">
             {backText}
           </p>
-          {/* You can add a small 'Join Now' or 'Explore' link here later */}
         </div>
       </div>
     </div>
