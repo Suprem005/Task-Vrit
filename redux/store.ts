@@ -1,0 +1,10 @@
+import { configureStore } from "@reduxjs/toolkit";
+import userReducer from "./user/userSlice";
+import postReducer from "./post/postSlice";
+
+export const store = configureStore({
+  reducer: {
+    users: userReducer,
+    posts: postReducer,
+  },
+});

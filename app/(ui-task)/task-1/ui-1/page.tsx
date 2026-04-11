@@ -1,16 +1,13 @@
-import ClarityCard from "@/app/component/card/ClarityCard";
-import LearnByDoingCard from "@/app/component/card/CarouselCard";
-import BoyWriting from "@/app/component/svg/BoyWriting";
-import HeadphoneGirl from "@/app/component/svg/HeadphoneGirl";
-import LaptopBoy from "@/app/component/svg/LaptopBoy";
-import ThinkingBoy from "@/app/component/svg/ThinkingBoy";
-
-import React from "react";
-import CarouselCard from "@/app/component/card/CarouselCard";
-import Image from "next/image";
+import CarouselCard from "@/app/component-card-svg/card/CarouselCard";
+import ClarityCard from "@/app/component-card-svg/card/ClarityCard";
+import BoyWriting from "@/app/component-card-svg/svg/BoyWriting";
+import HeadphoneGirl from "@/app/component-card-svg/svg/HeadphoneGirl";
+import LaptopBoy from "@/app/component-card-svg/svg/LaptopBoy";
+import RightArrow from "@/app/component-card-svg/svg/RightArrow";
+import ThinkingBoy from "@/app/component-card-svg/svg/ThinkingBoy";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 import Link from "next/link";
-import RightArrow from "@/app/component/svg/RightArrow";
 
 export interface BackSlide {
   title: string;
@@ -54,13 +51,22 @@ const Task1 = () => {
             className="h-full w-auto object-cover rounded-2xl"
           />
         </div>
-        <div className="pr-29 cursor-pointer">
+        <div className="pr-29 flex gap-2 cursor-pointer">
           <Link href={"/task-1/ui-2"}>
             <Button
               variant={"default"}
-              className="flex items-center justify-center hover:cursor-pointer"
+              className="flex items-center w-[100px] justify-center hover:cursor-pointer"
             >
-              Visit UI-2
+              UI-2
+              <RightArrow />
+            </Button>
+          </Link>
+          <Link href={"/users"}>
+            <Button
+              variant={"default"}
+              className="flex items-center w-[100px] justify-center hover:cursor-pointer"
+            >
+              Task-2
               <RightArrow />
             </Button>
           </Link>
