@@ -107,9 +107,7 @@ const UserPostDetails = () => {
           {!loadingApi && posts.length > 0 ? (
             posts.map((post) => <PostCard key={post.id} post={post} />)
           ) : !loadingApi && !error ? (
-            <p className="text-center text-gray-400 py-10">
-              No posts found for this user.
-            </p>
+            <p className="text-center text-gray-400 py-10">No posts found.</p>
           ) : null}
         </div>
       </div>
