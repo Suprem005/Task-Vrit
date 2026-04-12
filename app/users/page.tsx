@@ -1,11 +1,12 @@
 "use client";
 import { Button } from "@/components/ui/button";
-import { Field, FieldLabel } from "@/components/ui/field";
+import { Field } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import $axios from "@/lib/axios";
 import { setUsers } from "@/redux/user/userSlice";
 import { UserType } from "@/redux/user/userTypes";
-import React, { useEffect, useState } from "react";
+import Link from "next/link";
+import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import UserCard from "../component-card-svg/card/UserCard";
 
@@ -45,7 +46,7 @@ const UserListing = () => {
         <div>
           <h1 className="text-3xl font-semibold text-red-800">Users lists</h1>
         </div>
-        <div>
+        <div className="flex gap-4">
           <Field>
             <Input
               id="input-button-group"
@@ -56,6 +57,14 @@ const UserListing = () => {
               }}
             />
           </Field>
+          <Link href={"/"}>
+            <Button
+              variant={"default"}
+              className="flex items-center w-[100px] justify-center hover:cursor-pointer"
+            >
+              Home
+            </Button>
+          </Link>
         </div>
       </div>
       {loadingApi && <p>Loading users...</p>}

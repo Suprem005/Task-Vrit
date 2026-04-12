@@ -32,9 +32,12 @@ const LearnByDoingData: BackSlide[] | null = [
 
 const Task1 = () => {
   return (
-    <div className="flex flex-col flex-wrap items-center justify-center gap-10">
+    <div className="flex flex-col flex-wrap items-center justify-center">
+      <p className="text-start w-full text-xl text-gray-600 px-30 pt-2">
+        Your SkillShikshya Journey{" "}
+      </p>
       <div className="flex items-center justify-between w-full">
-        <div className="w-full flex items-center">
+        <div className="w-full flex items-center pb-10">
           <p className="text-left pl-29 font-bold text-4xl">
             <span className="text-emerald-600 font-bold text-4xl">Step</span>{" "}
             In.{" "}

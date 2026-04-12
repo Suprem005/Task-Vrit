@@ -81,12 +81,22 @@ const UserPostDetails = () => {
         <div>
           <h1 className="text-3xl font-bold">Posts for User {userId}</h1>
         </div>
-        <Link href={`/users/${userId}/add-post`}>
-          <Button className="hover:bg-emerald-900 flex items-center">
-            Add Posts
-            <Plus />
-          </Button>
-        </Link>
+        <div className="flex gap-4">
+          <Link href={`/users/${userId}/add-post`}>
+            <Button className="hover:bg-emerald-900 flex items-center">
+              Add Posts
+              <Plus />
+            </Button>
+          </Link>
+          <Link href={"/users"}>
+            <Button
+              variant={"default"}
+              className="flex items-center w-[100px] justify-center hover:cursor-pointer"
+            >
+              Back
+            </Button>
+          </Link>
+        </div>
       </div>
       <div className="p-6">
         {loadingApi && (
