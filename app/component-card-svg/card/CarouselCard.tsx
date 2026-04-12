@@ -33,7 +33,7 @@ const CarouselCard = ({
     <div
       className={`group @container ${bgColor} relative w-[592px] h-[341px] rounded-4xl flex flex-col  cursor-pointer mb-4`}
     >
-      {/* --- FRONT SLIDE --- */}
+      {/*Front slide*/}
       <div
         className={
           carouselData && carouselData.length > 0
@@ -108,7 +108,7 @@ const CarouselCard = ({
                 </CarouselItem>
               ))}
             </CarouselContent>
-            {/* Ensure buttons have high z-index */}
+
             <CarouselPrevious className="absolute left-4 top-1/2 -translate-y-1/2 z-50 bg-white/20 hover:bg-white/40 border-none text-white" />
             <CarouselNext className="absolute right-4 top-1/2 -translate-y-1/2 z-50 bg-white/20 hover:bg-white/40 border-none text-white" />
           </Carousel>
